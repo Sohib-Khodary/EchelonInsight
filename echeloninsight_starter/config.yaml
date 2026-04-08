@@ -1,0 +1,69 @@
+data_mode_default: live
+live_data:
+  ethereum_rpc_urls:
+  - https://ethereum-rpc.publicnode.com
+  - https://rpc.ankr.com/eth
+  - https://eth.llamarpc.com
+  - https://rpc.flashbots.net
+  ethereum_rpc_url: https://ethereum-rpc.publicnode.com
+  block_time_seconds: 12
+  price_providers:
+  - dexscreener
+  - coingecko
+  coingecko_base_url: https://api.coingecko.com/api/v3
+  coingecko_api_key: ''
+  token_price_vs_currency: usd
+  onchain_windows:
+    supply_change_hours: 24
+    baseline_days: 30
+  rpc_limits:
+    max_chunks: 40
+    chunk_size_blocks: 5000
+    max_logs_total: 50000
+weights:
+  supply_change_24h_pct: 0.12
+  tx_anomaly_score: 0.08
+  holder_concentration_top10_pct: 0.08
+  contract_verified: 0.05
+  admin_privileges_risk: 0.07
+  audit_age_days: 0.2
+  custodian_tier_risk: 0.12
+  docs_incompleteness: 0.1
+  price_deviation_pct: 0.1
+  redemption_unclear: 0.08
+normalization:
+  supply_change_24h_pct:
+    min: 0
+    max: 10
+  tx_anomaly_score:
+    min: 0
+    max: 3
+  holder_concentration_top10_pct:
+    min: 10
+    max: 90
+  audit_age_days:
+    min: 0
+    max: 180
+  price_deviation_pct:
+    min: 0
+    max: 5
+missing_data:
+  max_penalty_points: 20
+  min_coverage_no_penalty: 0.85
+labels:
+  low: 0
+  medium: 35
+  high: 65
+indicator_groups:
+  on_chain:
+  - supply_change_24h_pct
+  - tx_anomaly_score
+  - holder_concentration_top10_pct
+  - contract_verified
+  - admin_privileges_risk
+  off_chain:
+  - audit_age_days
+  - custodian_tier_risk
+  - docs_incompleteness
+  - price_deviation_pct
+  - redemption_unclear

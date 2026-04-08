@@ -1,0 +1,12 @@
+asset_id: paxg
+date_checked: null
+audit_date: null
+custodian_tier: A
+docs_completeness: 0.85
+redemption_clarity: 0.9
+underlying_price_usd: null
+sources:
+- title: Paxos – PAXG transparency / attestations
+  url: https://www.paxos.com/paxg-transparency
+- title: Paxos – PAXG product documentation
+  url: https://www.paxos.com/pax-gold/

@@ -1,0 +1,16 @@
+asset_id: ousg
+date_checked: null
+audit_date: null
+custodian_tier: B
+docs_completeness: 0.9
+redemption_clarity: 0.9
+underlying_price_usd: null
+sources:
+- title: Ondo docs – OUSG overview
+  url: https://docs.ondo.finance/qualified-access-products/ousg/overview
+- title: Ondo docs – Investing
+  url: https://docs.ondo.finance/qualified-access-products/ousg/investing
+- title: Ondo docs – Redeeming
+  url: https://docs.ondo.finance/qualified-access-products/ousg/redeeming
+- title: Ondo docs – Trust & Transparency
+  url: https://docs.ondo.finance/qualified-access-products/ousg/trust-and-transparency

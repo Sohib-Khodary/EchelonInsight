@@ -1,0 +1,12 @@
+asset_id: realt_marlowe
+date_checked: null
+audit_date: null
+custodian_tier: B
+docs_completeness: 0.75
+redemption_clarity: 0.8
+underlying_price_usd: null
+sources:
+- title: RealT – FAQ
+  url: https://realt.co/faq/
+- title: RealT – Properties / marketplace
+  url: https://realt.co/

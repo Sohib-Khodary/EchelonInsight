@@ -1,0 +1,10 @@
+asset_id,event_date,event_name,event_kind,tx_deviation_mult,supply_change_pct,supply_direction,holder_shift_pct,price_deviation_pct,price_direction,docs_shift,redemption_shift,custodian_tier_override,contract_verified_override,proxy_upgradeable_override,audit_age_add_days,notes
+paxg,2025-02-03,Orderly trading week,control,0.90,0.20,mint,0,0.20,up,0.00,0.00,,,,0,Quiet conditions should not create a large jump in the score.
+paxg,2025-08-05,Liquidity stress around redemption activity,stress,2.10,2.40,burn,4,1.80,down,-0.03,-0.08,,,,20,The replay adds a supply contraction and heavier trading with a modest price gap.
+paxg,2026-01-15,Sharp market dislocation day,stress,1.80,1.10,mint,3,2.90,down,-0.02,-0.05,,,,10,The replay checks whether the score reacts to a short but sharper dislocation.
+ousg,2025-03-11,Routine week,control,0.95,0.15,mint,0,0.15,up,0.00,0.00,,,,0,A calm window used to check for false alarms.
+ousg,2025-09-17,Redemption pressure and stale evidence,stress,2.40,3.20,burn,5,1.60,down,-0.08,-0.12,B,,,45,The replay combines heavier redemptions with slightly weaker documentation and clarity.
+ousg,2026-02-04,Short-lived bond market dislocation,stress,1.70,1.80,burn,2,2.20,down,-0.03,-0.08,,,,15,The replay tests whether price and trading pressure lift the score.
+realt_marlowe,2025-04-22,Routine marketplace week,control,0.90,0.00,mint,0,0.30,down,0.00,0.00,,,,0,A stable week should keep the score broadly steady.
+realt_marlowe,2025-10-09,Secondary-market liquidity squeeze,stress,2.10,0.00,mint,12,5.00,down,-0.05,-0.15,,,,25,The replay adds a large price gap with tighter liquidity and more concentration.
+realt_marlowe,2026-01-28,Concentration and control concern,stress,1.70,0.00,mint,18,3.50,down,-0.03,-0.10,,,true,20,The replay checks whether concentration and admin control push the score higher.

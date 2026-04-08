@@ -1,0 +1,4 @@
+asset_id,name,asset_type,chain,contract_address,issuer,custodian,coingecko_platform,coingecko_contract,availability
+paxg,PAX Gold (PAXG),gold,ethereum,0x45804880De22913dAFE09f4980848ECE6EcbAf78,Paxos,Brink's (issuer statement),ethereum,0x45804880De22913dAFE09f4980848ECE6EcbAf78,live
+ousg,Ondo Short-Term U.S. Government Bond Fund (OUSG),bonds,ethereum,0x1B19C19393e2d034D8Ff31ff34c81252FcBbee92,Ondo Finance,Third-party custodian (issuer statement),ethereum,0x1B19C19393e2d034D8Ff31ff34c81252FcBbee92,live
+realt_marlowe,RealT — 9943 Marlowe St (RET-9943),property,ethereum,0xe5f7ef61443fc36ae040650aa585b0395aef77c8,RealT,Varies by series (issuer statement),ethereum,0xe5f7ef61443fc36ae040650aa585b0395aef77c8,live
